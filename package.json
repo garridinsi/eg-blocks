@@ -16,7 +16,7 @@
 		"start": "wp-scripts start --webpack-copy-php"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^26.2.0"
+		"@wordpress/scripts": "^32.4.1"
 	},
 	"dependencies": {
 		"@garridinsi/eg-components": "^0.0.3"
